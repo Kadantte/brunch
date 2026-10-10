@@ -25,7 +25,7 @@ Empty lines between everything in <angle breackets> is intentional due to markdo
 [![Discord][discord-shield]][discord-url]
   
   ### I followed a video tutorial, now I'm having issues.
-  * Video guides are very frequently out of date or use potentially dangerous scripts. For the most up to date information and guides, be sure to read over this github page thouroughly *before* asking for help. 
+  * Video guides are very frequently out of date or use potentially dangerous scripts. For the most up to date information and guides, be sure to read over this github page thoroughly *before* asking for help. 
   
   ### My computer will not boot a Brunch USB, and I've followed all of the instructions correctly!
   * Some devices (notably Surface Go) will not boot a valid USB flash drive / SD card with secure boot on even if the shim binary is signed. For those devices, you will need to disable secure boot in your bios settings and use the legacy EFI bootloader by adding the `-l` parameter when running the chromeos-install.sh script.
@@ -314,7 +314,7 @@ It is currently recommended to only update ChromeOS when the matching version of
    * Replace `brunch_archive.tar.gz` with the file's actual filename.
    * Replace `recovery.bin` with the file's actual filename.
 
-```sudo chromeos-update -r ~/Downloads/recovery.bin -f ~/Downloads/brunch_archive.tar.gz```
+```sudo chromeos-update -r ~/MyFiles/Downloads/recovery.bin -f ~/MyFiles/Downloads/brunch_archive.tar.gz```
  * Restart ChromeOS after the update finishes.
   
   Brunch and ChromeOS can also be updated with [BiteDasher's Script][bite-dasher]
@@ -357,7 +357,7 @@ It is currently recommended to only update ChromeOS when the matching version of
  * Run the built in command to update Brunch.
    * Replace `brunch_archive.tar.gz` with the file's actual filename.
 
-```sudo chromeos-update -f ~/Downloads/brunch_archive.tar.gz```
+```sudo chromeos-update -f ~/MyFiles/Downloads/brunch_archive.tar.gz```
  * Restart ChromeOS after the update finishes.
   
   </details>
@@ -382,17 +382,6 @@ It is currently recommended to only update ChromeOS when the matching version of
 [swtpm]: https://github.com/stefanberger/swtpm
 [linux-surface]: https://github.com/linux-surface/linux-surface
 [chromebrew]: https://github.com/skycocker/chromebrew
-[intel-cpus]: https://en.wikipedia.org/wiki/Intel_Core
-[intel-list]: https://en.wikipedia.org/wiki/List_of_Intel_CPU_microarchitectures
-[atom-cpus]: https://en.wikipedia.org/wiki/Intel_Atom
-[atom-list]: https://en.wikipedia.org/wiki/List_of_Intel_Atom_microprocessors
-[amd-sr-list]: https://en.wikipedia.org/wiki/List_of_AMD_accelerated_processing_units#%22Stoney_Ridge%22_(2016)
-[amd-ry-list]: https://en.wikipedia.org/wiki/List_of_AMD_Ryzen_processors
-[recovery-bobba]: https://cros.tech/device/bobba
-[recovery-shyvana]: https://cros.tech/device/shyvana
-[recovery-jinlon]: https://cros.tech/device/jinlon
-[recovery-voxel]: https://cros.tech/device/voxel
-[recovery-gumboz]: https://cros.tech/device/gumboz
 [cros-tech]: https://cros.tech/
 [cros-official]: https://cros-updates-serving.appspot.com/
 [vboot-utils]: https://aur.archlinux.org/packages/vboot-utils
